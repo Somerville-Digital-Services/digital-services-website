@@ -1,0 +1,23 @@
+:root {
+  --cyan-screen: linear-gradient(var(--cyan), var(--cyan));
+  --cyan-light-screen: linear-gradient(rgb(0 163 224 / 0.35), rgb(0 163 224 / 0.35));
+  --black-screen: linear-gradient(#262626, #262626);
+  --orange-screen: linear-gradient(rgb(255 106 19 / 0.35), rgb(255 106 19 / 0.35));
+}
+h1 { font-size: clamp(1.5rem, 4vw, 2.75rem); }
+h1 a { text-decoration: none; }
+.seal { width: min(20vmin, 90px); filter: var(--seal-filter); top: 50%; bottom: auto; translate: 0 -50%; }
+.panel {
+  flex: 1 0 auto;
+  margin: clamp(32px, 5vw, 56px) calc(-1 * clamp(16px, 4vw, 56px)) 0;
+  padding: clamp(40px, 6vw, 80px) clamp(16px, 4vw, 56px);
+  background: rgba(255, 255, 255, 0.5);
+  color: var(--copy);
+  font: 18px/1.4 var(--body-font);
+  -webkit-font-smoothing: antialiased;
+}
+.column { max-width: 520px; margin: 0 auto; }
+.panel a:not(.button) { color: var(--orange); }
+button.button { border: 0; cursor: pointer; }
+.panel + .bar { margin-top: 0; }
+.column, .panel .buttons { max-width: 560px; }

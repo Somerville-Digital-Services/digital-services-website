@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QR Code · Somerville Digital Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,400;0,700;1,400&family=Schibsted+Grotesk:wght@900&display=swap">
+<link rel="stylesheet" href="../styles.css">
+<link rel="stylesheet" href="../subpage.css">
+<link rel="stylesheet" href="qrcode.css">
+<script src="qrcode.min.js"></script>
+<script src="app.js"></script>
+<script src="index.js"></script>
+</head>
+<body>
+<header class="hero">
+<div class="seal" aria-hidden="true"><img class="plate-c" src="../seal-c.svg" alt=""><img class="plate-k" src="../seal-k.svg" alt=""></div>
+<h1><a href="../"><span class="city" data-text="Somerville">Somerville</span></a><span class="grey" data-text="QR Code">QR Code</span></h1>
+</header>
+<main class="panel">
+<nav class="buttons">
+  <a class="button" href="../status/">Status</a>
+  <a class="button" href="../documentation/">Documentation</a>
+  <details class="dropdown">
+    <summary class="button">Tools ▾</summary>
+    <div class="dropdown-menu">
+      <a class="button" href="../qrcode/" aria-current="page">QRCode</a>
+    </div>
+  </details>
+</nav>
+<div class="column">
+  <div id="status" role="alert"></div>
+
+  <form id="regularData">
+    <h2>URL</h2>
+    <input id="text-input" name="text" type="text" inputmode="url" aria-label="URL" required>
+    <button class="button" type="submit">Generate</button>
+  </form>
+
+  <div id="qrCodeDisplay">
+    <button id="qrDownload" type="button" aria-label="Download QR code" onclick="App.onDownloadImage()"><img id="qrcode" alt="Generated Code"></button>
+    <small id="qrText"></small>
+    <div class="actions">
+      <button class="button" type="button" onclick="App.onDownloadImage()">Download Image</button>
+      <button class="button" type="button" onclick="App.onClearDisplay()">Clear</button>
+    </div>
+  </div>
+</div>
+</main>
+<footer class="bar" aria-hidden="true"></footer>
+</body>
+</html>
